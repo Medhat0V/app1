@@ -1,0 +1,32 @@
+.footer-head {
+  background-color: var(--second-color);
+  color: #fff;
+  text-align: center;
+  padding: 0px 40px ;
+}
+
+.footer-links a i {
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  line-height: 38px;
+  transition: all 0.5s ease;
+}
+
+.footer-links a i:hover {
+  color: var(--main-color);
+  border-color: var(--main-color);
+}
+
+.footer-copyright {
+  background-color: var(--second-color-alt);
+  padding: 11px 0px;
+}
+
+.footer-copyright p {
+  text-align: center;
+  color: #f0f8ff;
+  padding-top: 10px;
+}

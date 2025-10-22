@@ -1,0 +1,24 @@
+
+.form-control:focus {
+  box-shadow: none;
+}
+input {
+  z-index: 2;
+}
+label {
+  z-index: 1;
+  color: var(--main-color);
+  margin-bottom: 7px;
+  top: -30px;
+  transition: all 0.5s ease;
+}
+input:not(:placeholder-shown) + label {
+  top: -80px;
+}
+
+@media screen and (min-width: 992px) {
+  .contact-form {
+    width: 50%;
+  }
+}
+

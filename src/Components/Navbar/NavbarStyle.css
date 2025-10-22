@@ -1,0 +1,25 @@
+nav {
+  background-color: var(--second-color);
+}
+
+nav .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.nav-link {
+  width: fit-content;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  background-color: var(--main-color);
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.icon-menu { 
+  color: #fff;
+  font-size: 23px;
+}
